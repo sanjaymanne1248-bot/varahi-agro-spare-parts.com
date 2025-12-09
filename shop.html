@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shop agricultural spare parts for GAM and LOVEL harvesters. Filter by machine type, part type, and brand.">
+    <title>Shop Spare Parts | Varahi Agro</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <div class="header-top-contact">
+                    <a href="tel:7337336512">📞 7337336512</a>
+                    <a href="mailto:varahiagrospareparts01@gmail.com">✉️ varahiagrospareparts01@gmail.com</a>
+                </div>
+                <div>📍 Khammam, Telangana</div>
+            </div>
+        </div>
+        <div class="header-main container">
+            <div class="header-main-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">🌾</div>
+                    <div class="logo-text">
+                        <span class="logo-name">VARAHI AGRO</span>
+                        <span class="logo-tagline">Spare Parts</span>
+                    </div>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="shop.html" class="nav-link active">Shop</a></li>
+                        <li><a href="about.html" class="nav-link">About Us</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                        <li><a href="admin.html" class="nav-link">Admin</a></li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-accent">Get Quote</a>
+                </nav>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav">
+        <span class="mobile-nav-close">✕</span>
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="shop.html" class="mobile-nav-link">Shop</a>
+        <a href="about.html" class="mobile-nav-link">About Us</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <a href="admin.html" class="mobile-nav-link">Admin</a>
+    </div>
+
+    <!-- Page Header -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>Spare Parts Catalog</h1>
+            <p style="opacity: 0.9; font-size: 1.25rem;">Browse our complete range of quality agricultural spare parts
+            </p>
+        </div>
+    </section>
+
+    <!-- Shop Layout -->
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="shop-layout">
+                <!-- Filters Sidebar -->
+                <aside class="filters-sidebar">
+                    <h3 style="margin-bottom: var(--space-6);">Filter Products</h3>
+
+                    <!-- Search -->
+                    <div class="filter-group">
+                        <label class="filter-title">Search</label>
+                        <input type="text" id="shop-search" class="form-input" placeholder="Part name or number...">
+                    </div>
+
+                    <!-- Brand Filter -->
+                    <div class="filter-group">
+                        <h4 class="filter-title">Brand / Make</h4>
+                        <div class="filter-options">
+                            <div class="filter-option">
+                                <input type="radio" name="brand" id="brand-all" value="all" checked>
+                                <label for="brand-all">All Brands</label>
+                            </div>
+                            <div class="filter-option">
+                                <input type="radio" name="brand" id="brand-gam" value="GAM">
+                                <label for="brand-gam">GAM</label>
+                            </div>
+                            <div class="filter-option">
+                                <input type="radio" name="brand" id="brand-lovel" value="LOVEL">
+                                <label for="brand-lovel">LOVEL</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Machine Type Filter -->
+                    <div class="filter-group">
+                        <h4 class="filter-title">Machine Type</h4>
+                        <div class="filter-options">
+                            <div class="filter-option">
+                                <input type="radio" name="machineType" id="machine-all" value="all" checked>
+                                <label for="machine-all">All Machines</label>
+                            </div>
+                            <div class="filter-option">
+                                <input type="radio" name="machineType" id="machine-harvesters" value="Harvesters">
+                                <label for="machine-harvesters">Harvesters</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Part Type Filter -->
+                    <div class="filter-group">
+                        <h4 class="filter-title">Part Type</h4>
+                        <div class="filter-options">
+                            <div class="filter-option">
+                                <input type="radio" name="partType" id="part-all" value="all" checked>
+                                <label for="part-all">All Parts</label>
+                            </div>
+                            <div class="filter-option">
+                                <input type="radio" name="partType" id="part-engine" value="Engine">
+                                <label for="part-engine">Engine</label>
+                            </div>
+                            <div class="filter-option">
+                                <input type="radio" name="partType" id="part-transmission" value="Transmission">
+                                <label for="part-transmission">Transmission</label>
+                            </div>
+                            <div class="filter-option">
+                                <input type="radio" name="partType" id="part-hydraulics" value="Hydraulics">
+                                <label for="part-hydraulics">Hydraulics</label>
+                            </div>
+                            <div class="filter-option">
+                                <input type="radio" name="partType" id="part-filters" value="Filters">
+                                <label for="part-filters">Filters</label>
+                            </div>
+                            <div class="filter-option">
+                                <input type="radio" name="partType" id="part-blades" value="Blades">
+                                <label for="part-blades">Blades</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-outline" style="width: 100%;" onclick="clearAllFilters()">Clear All
+                        Filters</button>
+                </aside>
+
+                <!-- Products Grid -->
+                <div>
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-6);">
+                        <p id="product-count" style="margin: 0; font-weight: 500;">Loading products...</p>
+                    </div>
+                    <div class="products-grid" id="products-grid"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="margin-bottom: var(--space-4);">
+                        <div class="logo-icon">🌾</div>
+                        <div class="logo-text">
+                            <span class="logo-name" style="color: white;">VARAHI AGRO</span>
+                            <span class="logo-tagline">Spare Parts</span>
+                        </div>
+                    </div>
+                    <p>15 Years of Field Expertise. Parts You Can Trust.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Shop by Brand</h4>
+                    <ul class="footer-links">
+                        <li><a href="shop.html?brand=GAM">GAM Parts</a></li>
+                        <li><a href="shop.html?brand=LOVEL">LOVEL Parts</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li>📍 Khammam, Telangana</li>
+                        <li><a href="tel:7337336512">📞 7337336512</a></li>
+                        <li><a href="mailto:varahiagrospareparts01@gmail.com">✉️ varahiagrospareparts01@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Varahi Agro Spare Parts. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            setFiltersFromUrl();
+            initShopFilters();
+        });
+    </script>
+</body>
+
+</html>
